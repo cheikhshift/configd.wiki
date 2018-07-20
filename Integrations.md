@@ -6,8 +6,8 @@ Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd
 ## REST API
 Here is a set of code samples showing how to download configuration data. Header `TOKEN` is retrieved from a config'd dashboard.
 
-### Return data 
-The returned from the rest API is in JSON format. The schema is as follows : 
+### Returned data 
+The data returned from the rest API is in JSON format. The schema is as follows : 
 
 	{
 		"Config" : {} // later filled with your configuration data
