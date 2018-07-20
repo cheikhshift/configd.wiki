@@ -1,7 +1,7 @@
 # Integrations
 
 ## Add configuration data as dependency.
-Get `configd-launcher` by clicking [here](https://github.com/cheikhshift/configd-injector).
+Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd-injector).
 
 ## REST API
 Here is a set of code samples showing how to download configuration data. Header `TOKEN` is retrieved from a config'd dashboard.
