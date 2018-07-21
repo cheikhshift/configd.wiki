@@ -29,5 +29,5 @@ The program reads configuration data from environment variables.
 Environment variable `CONFIGD` can be used to set a default API key.
 
 ### CONFIGD_URL
-Environment variable `CONFIGD_URL` defines which URL (unique resource locator)  the program will use for fetching configuration data. 
+Environment variable `CONFIGD_URL` defines which URL (unique resource locator)  the program will be used for fetching configuration data. 
 An example URL, with an instance on localhost would be : `http://localhost:8000/get_configuration`
