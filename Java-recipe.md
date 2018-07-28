@@ -11,7 +11,7 @@ This page covers how to integrate `configd` with a Java project.
 
 	public string getTextfield()...
 
-Prior to calling any getter method, you must initialize your configuration object (`Config c = new Config()`). One initialized your data will be available, without any extra code required. 
+Prior to calling any getter method, you must initialize your configuration object (`Config c = new Config()`). Once initialized, your data will be available, without any extra code required. 
 
  The values returned by the generated getter methods are set with `configd`'s web interface.
 
