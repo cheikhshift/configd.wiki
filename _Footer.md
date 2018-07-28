@@ -1,4 +1,4 @@
-Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd-injector).
+Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd/wiki/Customizing-configd-injector).
 
 ### How Configd Works (Overview)
 
