@@ -3,6 +3,7 @@
 ## Add configuration data as dependency.
 Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd-injector).
 
+
 ## REST API
 Here is a set of code samples showing how to download configuration data. Header `TOKEN` is retrieved from a config'd dashboard.
 
@@ -18,8 +19,7 @@ The data returned from the rest API is in JSON format. The schema is as follows 
 1. [PHP](#php)
 2. [CURL](#curl)
 3. [PYTHON](#python)
-4. [JAVA](#java)
-5. [RUBY](#ruby)
+4. [RUBY](#ruby)
 
 #### PHP
 
@@ -44,12 +44,6 @@ The data returned from the rest API is in JSON format. The schema is as follows 
 	  }
 	)
 
-#### JAVA
-
-	// These code snippets use an open-source library. http://unirest.io/java
-	HttpResponse<JsonNode> response = Unirest.get("https://configd.gophersauce.com/get_configuration")
-	.header("TOKEN", "<required>")
-	.asJson();
 
 #### RUBY
 
