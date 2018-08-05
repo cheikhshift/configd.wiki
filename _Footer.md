@@ -8,3 +8,5 @@ Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd
 4. User deploys code.
 5. Repeat.
 
+Learn more about `configd` [here](https://configd.gophersauce.com)
+
