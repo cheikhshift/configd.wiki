@@ -10,7 +10,7 @@ This page covers how to integrate `configd` with a TypeScript project.
 
 	public getTextfield() : string 
 
-Prior to calling any getter function, you must initialize your configuration class (`Config c = new Config()`). Once initialized, your data will be available, without any extra code required. 
+Prior to calling any getter function, you must initialize your configuration class (`c : Config = new Config()`). Once initialized, your data will be available, without any extra code required. 
 
  The values returned by the generated getter methods are set with `configd`'s web interface.
 
