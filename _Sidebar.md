@@ -1,1 +1,0 @@
-Get Docker image [here](https://hub.docker.com/r/cheikhseck/configd/) (10mbs only!)
