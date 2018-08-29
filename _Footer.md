@@ -1,5 +1,9 @@
 Get `configd-injector` by clicking [here](https://github.com/cheikhshift/configd/wiki/Customizing-configd-injector).
 
+### Get docker image
+
+Get Docker image [here](https://hub.docker.com/r/cheikhseck/configd/) (10mb only!)
+
 ### How Configd Works (Overview)
 
 1. User creates custom configuration, and saves API key of data.
